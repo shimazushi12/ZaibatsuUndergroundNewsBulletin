@@ -1,0 +1,45 @@
+/* Colours, type sizes and spacing. Change them here and the whole site follows. */
+@font-face { font-family: "Libre Caslon Condensed"; src: url("../assets/fonts/libre-caslon-condensed.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "Libre Caslon Condensed"; src: url("../assets/fonts/libre-caslon-condensed-italic.woff2") format("woff2"); font-weight: 400 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "Schibsted Grotesk"; src: url("../assets/fonts/schibsted-grotesk.woff2") format("woff2"); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: "Schibsted Grotesk"; src: url("../assets/fonts/schibsted-grotesk-italic.woff2") format("woff2"); font-weight: 400 900; font-style: italic; font-display: swap; }
+
+/* only used by adverts */
+@font-face { font-family: "Alfa Slab One"; src: url("../assets/fonts/alfa-slab-one.woff2") format("woff2"); font-display: swap; }
+@font-face { font-family: "Archivo"; src: url("../assets/fonts/archivo.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
+@font-face { font-family: "Limelight"; src: url("../assets/fonts/limelight.woff2") format("woff2"); font-display: swap; }
+
+:root {
+  --serif: "Libre Caslon Condensed", "Bodoni 72", "Times New Roman", serif;
+  --sans: "Schibsted Grotesk", "Helvetica Neue", Arial, sans-serif;
+
+  /* light reading mode */
+  --paper: #fbfaf6;      /* page */
+  --ivory: #e7e0d0;      /* warm fields */
+  --ink: #0b0b0b;        /* text */
+  --mid: #5f5b53;        /* secondary text */
+  --rule: rgb(11 11 11 / .2);
+  --crimson: #a30f2d;    /* breaking news and important notices only */
+  --ground: #000;        /* everything below the ground line */
+  --on-ground: #f1ebdd;
+  --on-ground-mid: #a8a194;
+  --rule-ground: rgb(241 235 221 / .24);
+
+  --max: 1720px;         /* widest the content gets */
+  --gutter: clamp(18px, 3.6vw, 60px);
+  --edge: max(var(--gutter), calc((100vw - var(--max)) / 2 + var(--gutter))); /* from the content to the edge of the screen */
+  --gap: clamp(20px, 2.4vw, 40px);
+  --sec: clamp(64px, 8.5vw, 136px);
+  --rise: cubic-bezier(.2, .75, .15, 1);
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+  --paper: #181818; --ivory: #262421; --ink: #f1ebdd; --mid: #aaa396; --rule: rgb(241 235 221 / .22); --crimson: #ee5f79;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #181818; --ivory: #262421; --ink: #f1ebdd; --mid: #aaa396; --rule: rgb(241 235 221 / .22); --crimson: #ee5f79;
+    color-scheme: dark;
+  }
+}

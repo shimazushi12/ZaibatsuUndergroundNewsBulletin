@@ -1,0 +1,51 @@
+/* All movement. Only applies when js/motion.js adds the "motion" class, which
+   it does not do for readers who ask their device for reduced motion. */
+
+/* words rise from behind the line they stand on */
+.w { display: inline-block; overflow: hidden; vertical-align: top; padding: .14em .08em .36em; margin: -.14em -.08em -.36em; } .w > span { display: inline-block; }
+.motion [data-words] .w > span { transform: translateY(150%); transition: transform .95s var(--rise) calc(var(--i) * 48ms); }
+.motion [data-words].in .w > span { transform: none; }
+
+/* photographs are uncovered from the ground up, and settle */
+.motion .pic[data-reveal] img, .motion .pic[data-reveal] .slot { clip-path: inset(100% 0 0); transform: scale(1.14); transition: clip-path 1.1s var(--rise), transform 1.5s var(--rise), scale 1.1s var(--rise); }
+.motion .pic[data-reveal] { background: transparent; transition: background 0s .9s; }
+.motion .pic[data-reveal].in { background: #111; } .motion .pic[data-reveal].is-empty.in { background: var(--ivory); }
+.motion .pic[data-reveal].in img, .motion .pic[data-reveal].in .slot { clip-path: inset(0); transform: none; }
+
+/* masthead: the ground rises and the letters settle into it */
+@media (prefers-reduced-motion: no-preference) {
+  .mast .z-upper { animation: mast-up 1.1s var(--rise) both; } .mast .z-lower { animation: mast-down 1.1s var(--rise) both; } .mast .mast-z { overflow: hidden; }
+  .panel:not([hidden]) { animation: open .42s var(--rise); } .panel:not([hidden]) .panel-in { animation: fade .35s both; }
+  .menu:not([hidden]) { animation: rise .5s var(--rise); } .menu:not([hidden]) nav a { animation: item .6s var(--rise) both; } .menu nav a:nth-child(2) { animation-delay: .04s !important; } .menu nav a:nth-child(3) { animation-delay: .08s !important; } .menu nav a:nth-child(4) { animation-delay: .12s !important; } .menu nav a:nth-child(5) { animation-delay: .16s !important; } .menu nav a:nth-child(n+6) { animation-delay: .2s !important; }
+  .docs [open] > div { animation: open .45s var(--rise); } .viewer[open] { animation: fade .25s; } .viewer .pic { animation: fade .35s; }
+}
+@keyframes mast-up { from { transform: translateY(102%); } }
+@keyframes mast-down { from { transform: translate(-3.2%, -102%); } }
+@keyframes open { from { clip-path: inset(0 0 100%); } to { clip-path: inset(0); } }
+@keyframes rise { from { clip-path: inset(100% 0 0); } to { clip-path: inset(0); } }
+@keyframes item { from { transform: translateY(50%); opacity: 0; } }
+@keyframes fade { from { opacity: 0; } }
+
+/* page curtain: black rises to leave a page, and lifts away on the next one */
+.curtain { position: fixed; inset: 0; z-index: 90; background: #000; pointer-events: none; transform: translateY(100%); visibility: hidden; }
+.leaving .curtain { visibility: visible; transform: none; transition: transform .42s cubic-bezier(.7, 0, .25, 1); }
+.arriving .curtain { visibility: visible; transform: none; animation: lift .1s 3s forwards; }
+.arriving.arrived .curtain { transform: translateY(-100%); transition: transform .6s cubic-bezier(.7, 0, .2, 1); animation: none; }
+@keyframes lift { to { transform: translateY(-100%); } }
+
+/* changing lists and sections in place */
+.swap-area { view-transition-name: area; }
+::view-transition-group(area) { animation-duration: .45s; }
+::view-transition-old(area) { animation: vt-out .2s both; } ::view-transition-new(area) { animation: vt-in .5s .1s var(--rise) both; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .01s; }
+@keyframes vt-out { to { opacity: 0; } }
+@keyframes vt-in { from { clip-path: inset(0 0 100%); opacity: .2; } to { clip-path: inset(0); opacity: 1; } }
+
+/* reading mode: the new colour comes up from the ground */
+[data-swap="theme"] .swap-area { view-transition-name: none; }
+[data-swap="theme"]::view-transition-old(root) { animation: none; } [data-swap="theme"]::view-transition-new(root) { animation: rise .75s cubic-bezier(.6, 0, .15, 1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+  .curtain { display: none; } .ticker-view { overflow-x: auto; }
+}

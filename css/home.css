@@ -1,0 +1,65 @@
+/* ---------- Top story ---------- */
+.lead { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: var(--gap); padding-top: clamp(20px, 2.4vw, 36px); align-items: stretch; }
+.lead-words { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+.lead-head { font: 400 8rem/.8 var(--serif); letter-spacing: -.045em; margin-left: -.03em; padding-bottom: .2em; }
+.lead-head a { display: block; }
+.lead-text { display: grid; grid-template-columns: 1fr 1.25fr; gap: var(--gap); border-top: 1px solid var(--ink); padding-top: 18px; }
+.lead-sub { font: 400 clamp(1.5rem, 1.75vw, 1.8rem)/1.16 var(--serif); margin-top: 10px; text-wrap: pretty; }
+.lead-body { font-size: 1rem; line-height: 1.58; } .lead-body p + p { margin-top: .7em; }
+.lead-photo { display: flex; flex-direction: column; margin-right: calc(-1 * var(--edge)); }
+.lead-photo a { flex: 1; min-height: clamp(420px, 46vw, 740px); position: relative; overflow: hidden; display: block; } .lead-photo .pic { position: absolute; inset: 0; aspect-ratio: auto; }
+.latest, .sec, .recent { padding-top: var(--sec); } .ad-gap { margin-top: var(--sec); }
+
+/* ---------- Latest ---------- */
+.latest-grid { display: grid; grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr); gap: clamp(28px, 4vw, 72px); }
+.latest-list > * + * { margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--rule); }
+
+/* ---------- Case band ---------- */
+.case-band { background: var(--ground); color: var(--on-ground); margin-top: var(--sec); padding-block: clamp(52px, 6.5vw, 104px) clamp(36px, 4.5vw, 72px); --fill: var(--on-ground); --on-fill: #000; }
+.case-top { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 88px); align-items: center; }
+.case-kind { font-weight: 600; margin-bottom: 12px; }
+.case-line { font-size: 1.15rem; line-height: 1.5; max-width: 46ch; margin: 22px 0; color: var(--on-ground-mid); }
+.case-state { margin-bottom: 26px; } .case-state b { display: block; font-size: 1.05rem; }
+.case-photo { display: block; overflow: hidden; }
+
+/* ---------- Today in Zaibatsu ---------- */
+.today { display: grid; grid-template-columns: 1.15fr 1.35fr 1.1fr 1.2fr; gap: 28px clamp(24px, 3vw, 56px); margin-top: clamp(40px, 5vw, 80px); } .today > div { border-top: 1px solid var(--ink); padding-top: 14px; }
+.today h2 { font-weight: 600; margin-bottom: 6px; } .today-sky > b { font: 400 5.4rem/.8 var(--serif); letter-spacing: -.03em; display: block; margin: 6px 0 14px; } .today-sky > p { max-width: 24ch; }
+.today-sky ul { display: flex; gap: 22px; margin-top: 14px; font-size: .88rem; } .today-sky li { display: grid; } .today-sky li span { color: var(--mid); }
+.lines li { display: flex; gap: 14px; justify-content: space-between; align-items: baseline; padding: 10px 0; border-bottom: 1px solid var(--rule); } .lines li span { flex: 1; } .lines small { color: var(--mid); font-size: .88rem; text-align: right; } .lines b { font-weight: 600; }
+
+/* ---------- Sections ---------- */
+.pair { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 112px); } .pair.flip { grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); } .pair.even { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.below { margin-top: 30px; padding-top: 30px; border-top: 1px solid var(--rule); } .below:empty { display: none; } .below .side { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+.ruled > * + * { margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--rule); } .ruled .side { grid-template-columns: minmax(0, 2.2fr) minmax(0, 1fr); }
+.business > .story + .story { margin-top: 30px; padding-top: 30px; border-top: 1px solid var(--rule); }
+.city-grid { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 3.4vw, 60px); }
+.latest-main .side { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); } .latest-main .sub { font-size: 1.1rem; margin-top: 18px; }
+.op-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(24px, 3.4vw, 60px); } .op { display: flex; flex-direction: column; } .op h3 { font-style: italic; } .op h3 a:hover { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 6px; } .op .sub { margin: 16px 0 24px; } .op-by { margin-top: auto; border-top: 1px solid var(--rule); padding-top: 12px; color: var(--mid); font-size: .92rem; } .op-by b { display: block; color: var(--ink); }
+.case-also { margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--rule-ground); color: var(--on-ground-mid); } .case-also a { color: var(--on-ground); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+
+.inv-band { background: var(--ivory); margin-top: var(--sec); padding-block: clamp(44px, 5.5vw, 88px); }
+.inv { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 96px); align-items: start; }
+.inv li + li { border-top: 1px solid var(--rule); }
+.inv li a { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 24px; padding: 18px 0; transition: padding .5s var(--rise), color .3s; color: var(--mid); } .inv li a.on { color: var(--ink); padding-left: 26px; } .inv small { font-size: .88rem; } .inv .t-l { font-size: clamp(2.1rem, 3.35vw, 3.5rem); }
+.inv-view { position: sticky; top: 96px; } .inv-photos { position: relative; aspect-ratio: 4/5; overflow: hidden; } .inv-photos .pic { position: absolute; inset: 0; clip-path: inset(100% 0 0); }
+.inv-photos .pic.was { clip-path: inset(0); z-index: 0; } .inv-photos .pic.on { clip-path: inset(0); z-index: 1; transition: clip-path .7s var(--rise); } .inv-view .sub { margin-top: 14px; min-height: 4.7em; }
+
+.recent-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px var(--gap); } .recent-grid time { font-size: .84rem; color: var(--mid); } .recent-grid h3 { font-weight: 600; font-size: 1.05rem; line-height: 1.35; margin-top: 4px; text-wrap: balance; } .recent-grid a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+.arch-band { background: var(--ivory); margin-top: var(--sec); margin-bottom: calc(-1 * var(--sec)); padding-block: clamp(52px, 6vw, 96px); }
+.arch { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); gap: clamp(32px, 6vw, 112px); } .arch > div p { margin: 20px 0 28px; max-width: 34ch; }
+.arch li a { display: grid; grid-template-columns: minmax(170px, 1fr) minmax(0, 1.6fr) 76px; align-items: center; gap: 20px; padding: 13px 0; border-top: 1px solid var(--rule); } .arch li i { display: block; height: 10px; background: linear-gradient(var(--ink), var(--ink)) 0 0 / calc(var(--n) * 100%) 100% no-repeat; transition: background-size .5s var(--rise); } .arch li a:hover i { background-size: 100% 100%; } .arch small { text-align: right; font-size: .88rem; color: var(--mid); }
+
+@media (max-width: 1080px) {
+  .lead-text { grid-template-columns: 1fr; } .latest-grid { grid-template-columns: 1fr; } .recent-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .today { grid-template-columns: 1fr 1fr; } .city-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); } .city-grid .ad { grid-column: 1 / -1; } .op-grid { grid-template-columns: 1fr 1fr; } .op-grid .ad { grid-column: 1 / -1; }
+}
+@media (max-width: 820px) {
+  .lead, .case-top, .pair, .pair.flip, .pair.even, .inv, .arch, .city-grid, .op-grid { grid-template-columns: minmax(0, 1fr); }
+  /* headline, then photo, then text */
+  .lead { gap: 18px; } .lead-words { display: contents; } .lead-photo { order: 1; } .lead-text { order: 2; }
+  .pair, .pair.flip, .pair.even { gap: 0; } .lead-photo { margin-inline: calc(-1 * var(--gutter)); } .lead-photo figcaption { padding-inline: var(--gutter); } .lead-photo a { min-height: 0; aspect-ratio: 5/4; }
+  .case-photo { order: -1; } .inv-view { display: none; } .inv li a, .inv li a.on { color: var(--ink); padding-left: 0; }
+}
+@media (max-width: 640px) { .today { grid-template-columns: minmax(0, 1fr); } .latest-main .side { grid-template-columns: minmax(0, 1fr); } .latest-main .pic { aspect-ratio: 5/4; } .below .side, .ruled .side { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); } .below .side .cover, .ruled .side .cover { order: 0; } .recent-grid { grid-template-columns: 1fr; gap: 20px; } .arch li a { grid-template-columns: 1fr auto; } .arch li i { display: none; } }

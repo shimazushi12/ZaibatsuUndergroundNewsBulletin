@@ -1,0 +1,57 @@
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: 84px; background: var(--paper); }
+html.locked { overflow: hidden; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.55 var(--sans); overflow-x: clip; }
+h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+h1, h2, h3 { font-weight: 400; }
+a { color: inherit; text-decoration: none; }
+img { display: block; max-width: 100%; }
+button, input, select { font: inherit; color: inherit; }
+button { background: none; border: 0; padding: 0; cursor: pointer; }
+button:disabled { cursor: default; opacity: .32; }
+[hidden] { display: none !important; }
+main:focus, .case-part:focus { outline: none; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+::selection { background: var(--ink); color: var(--paper); }
+mark { background: none; color: inherit; box-shadow: inset 0 -.36em var(--ivory); }
+:root[data-theme="dark"] mark { box-shadow: inset 0 -.36em #5a5243; }
+
+.wrap { max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.skip { position: fixed; z-index: 100; top: 8px; left: 8px; padding: 12px 18px; background: var(--ink); color: var(--paper); translate: 0 -200%; }
+.skip:focus { translate: 0 0; }
+.icon { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.5; display: block; }
+
+/* Serif sizes */
+.t-xxl, .t-xl, .t-l, .t-m, .t-s { font-family: var(--serif); text-wrap: balance; }
+.t-xxl { font-size: clamp(4.2rem, 13.5vw, 13rem); line-height: .86; letter-spacing: -.025em; }
+.t-xl { font-size: clamp(3rem, 6.8vw, 6.6rem); line-height: .92; letter-spacing: -.018em; }
+.t-l { font-size: clamp(2.3rem, 3.9vw, 3.8rem); line-height: .98; letter-spacing: -.012em; }
+.t-m { font-size: clamp(1.75rem, 2.2vw, 2.15rem); line-height: 1.05; letter-spacing: -.005em; }
+.t-s { font-size: 1.5rem; line-height: 1.12; }
+
+.sub { color: var(--mid); max-width: 58ch; text-wrap: pretty; }
+.meta { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; font-size: .84rem; color: var(--mid); }
+.meta .cat, .row-side .cat { color: var(--ink); font-weight: 600; }
+.cat:hover { text-decoration: underline; text-underline-offset: 3px; }
+.status { color: var(--crimson); font-weight: 700; }
+
+.more { display: inline-block; font-weight: 600; font-size: .95rem; padding-block: 6px; background: linear-gradient(currentColor, currentColor) 0 calc(100% - 5px) / 100% 1px no-repeat; transition: background-size .4s var(--rise); }
+.more:hover { background-size: 34% 1px; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 26px; font-weight: 600; border: 1px solid currentColor; background: linear-gradient(var(--fill, var(--ink)), var(--fill, var(--ink))) 0 100% / 100% 0 no-repeat; transition: background-size .38s var(--rise), color .25s; }
+.button:not(:disabled):hover { background-size: 100% 100%; color: var(--on-fill, var(--paper)); }
+
+.chips { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.chips button { min-height: 44px; font-weight: 600; color: var(--mid); position: relative; }
+.chips button::after { content: ""; position: absolute; inset: auto 0 8px; height: 2px; background: var(--ink); scale: 0 1; transform-origin: 0 50%; transition: scale .35s var(--rise); }
+.chips button[aria-pressed="true"] { color: var(--ink); }
+.chips button[aria-pressed="true"]::after { scale: 1 1; }
+.chips button:hover { color: var(--ink); }
+.chips small { font-weight: 400; }
+
+.pick { min-width: 0; display: grid; gap: 2px; font-size: .84rem; color: var(--mid); }
+.pick select { width: 100%; text-overflow: ellipsis; appearance: none; min-height: 46px; padding: 0 34px 0 0; font-size: 1rem; font-weight: 600; color: var(--ink); border: 0; border-bottom: 1px solid var(--ink); border-radius: 0; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23888' stroke-width='1.6'/%3E%3C/svg%3E") right 4px center / 12px no-repeat; cursor: pointer; }
+.pick option { background: var(--paper); color: var(--ink); }
+.empty { padding: 48px 0; max-width: 46ch; font-size: 1.15rem; }
+.empty .button { margin-top: 22px; }

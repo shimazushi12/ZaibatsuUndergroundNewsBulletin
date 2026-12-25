@@ -1,0 +1,68 @@
+/* Adverts and classifieds. Each "look" is its own small design, so the
+   adverts feel like they came from different companies. */
+.ad { position: relative; } .ad > small { display: block; font-size: .8rem; color: var(--mid); padding-bottom: 6px; }
+.ad > a, .ad > div { display: grid; grid-template-columns: minmax(0, 1fr); overflow: hidden; } .ad-copy, .ad-copy > * { display: block; } .ad-line { text-wrap: balance; }
+.ad-band > small { max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); } .wrap .ad-band > small { padding-inline: 0; }
+.ad a:hover .ad-line { text-decoration: underline; text-decoration-thickness: .04em; text-underline-offset: .1em; }
+.ad .pic img { transition: scale 1.4s var(--rise); } .ad a:hover .pic img { scale: 1.025; }
+
+/* bands: a photograph and a message, side by side */
+.ad-band > a, .ad-band > div { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); min-height: clamp(320px, 34vw, 600px); } .ad-band .pic { height: 100%; min-height: 240px; aspect-ratio: auto; } .ad-band .ad-copy { padding: clamp(26px, 3.6vw, 64px); display: flex; flex-direction: column; justify-content: center; }
+/* words only, until the photo is there */
+.ad-band .pic.is-empty { display: none; } .ad-band:has(.is-empty) > a, .ad-band:has(.is-empty) > div { grid-template-columns: minmax(0, 1fr) !important; min-height: clamp(280px, 26vw, 440px); }
+.ad-band:has(.is-empty) .ad-copy { width: 100%; max-width: var(--max); margin-inline: auto; padding-inline: var(--gutter); } .ad-band:has(.is-empty) .ad-line { font-size: clamp(2.8rem, 8.4vw, 9rem); } .ad-band:has(.is-empty) .ad-brand { margin-bottom: 24px; } .ad-band:has(.is-empty) .ad-line { margin-block: auto 20px; } .ad-band.look-wide:has(.is-empty) .ad-line { font-size: clamp(2.2rem, 6vw, 6.6rem); }
+/* blocks: words only, sized by the column they sit in */
+.ad-block { container-type: inline-size; display: flex; flex-direction: column; } .ad-block > a, .ad-block > div { flex: 1; min-height: 340px; } .ad-block .ad-copy { padding: clamp(22px, 8cqw, 48px); display: flex; flex-direction: column; }
+
+/* a block can carry a photo above its words */
+.ad-block .pic { aspect-ratio: 3/2; } .ad-block .pic.is-empty { display: none; } .ad-block:has(.pic:not(.is-empty)) > a, .ad-block:has(.pic:not(.is-empty)) > div { grid-template-rows: auto 1fr; }
+
+/* slab: shop signs */
+.look-slab > a, .look-slab > div { background: #0a47e6; color: #fff; border-bottom: 14px solid #26d3e8; } .look-slab .ad-line { font: 400 clamp(3rem, 6.4vw, 7rem)/.92 "Alfa Slab One", serif; } .look-slab .ad-brand { font: 400 1.4rem/1 "Alfa Slab One", serif; margin-bottom: auto; } .look-slab .ad-text { margin: 22px 0 auto; font-size: 1.1rem; max-width: 30ch; } .look-slab .ad-foot { font-weight: 700; margin-top: 24px; }
+
+/* kitchen: a lit restaurant window */
+.look-kitchen > a, .look-kitchen > div { background: #00744f; color: #fff6df; } .look-kitchen .ad-brand { font: 800 1.15rem/1.1 "Archivo", sans-serif; font-stretch: 112%; color: #ffd45e; } .look-kitchen .ad-line { font: 900 clamp(2.2rem, 14cqw, 4.4rem)/.92 "Archivo", sans-serif; font-stretch: 78%; letter-spacing: -.02em; margin: 24px 0; } .look-kitchen .ad-text { margin-bottom: auto; } .look-kitchen .ad-foot { margin-top: 24px; font-weight: 600; }
+
+/* wide: engines and espresso */
+.look-wide > a, .look-wide > div { background: #ffc21a; color: #000; }
+.ad-block.look-wide > a, .ad-block.look-wide > div { background: #f26a1b; } .look-wide .ad-brand { font: 800 1rem/1 "Archivo", sans-serif; font-stretch: 125%; } .look-wide .ad-line { font: 900 clamp(2rem, 13cqw, 4.2rem)/.95 "Archivo", sans-serif; font-stretch: 125%; letter-spacing: -.035em; margin: auto 0 20px; padding-top: 32px; } .look-wide .ad-foot { margin-top: 8px; font-weight: 600; }
+.ad-band.look-wide .ad-line { font-size: clamp(2rem, 3.5vw, 3.9rem); }
+
+/* fashion: one colour, one joke, no smiling */
+.look-fashion > a, .look-fashion > div { background: #c4141a; color: #fff; } .look-fashion .ad-brand { font: 800 1.15rem/1 "Archivo", sans-serif; font-stretch: 125%; margin-bottom: auto; } .look-fashion .ad-line { font: 900 clamp(2.6rem, 5vw, 5.6rem)/.88 "Archivo", sans-serif; font-stretch: 70%; letter-spacing: -.02em; margin: 40px 0 22px; } .look-fashion .ad-text { max-width: 28ch; font-size: 1.08rem; } .look-fashion .ad-foot { margin-top: auto; padding-top: 28px; font-weight: 600; }
+
+/* instore: BE Fashion with the prices on */
+.look-instore > a, .look-instore > div { background: #ffb3d2; color: #a10c13; } .look-instore .ad-brand { font: 800 1.15rem/1 "Archivo", sans-serif; font-stretch: 125%; margin-bottom: auto; } .look-instore .ad-line { font: 900 clamp(2.5rem, 4.5vw, 5rem)/.9 "Archivo", sans-serif; font-stretch: 70%; letter-spacing: -.02em; margin: 36px 0 20px; } .look-instore .ad-text { max-width: 32ch; font-size: 1.05rem; } .look-instore .ad-foot { margin-top: auto; padding-top: 26px; font-weight: 700; }
+
+/* night: one pink jacket in the dark */
+.look-night > a, .look-night > div { background: #ff4fa3; color: #14061a; } .look-night .ad-brand { font: 800 1.1rem/1 "Archivo", sans-serif; font-stretch: 125%; } .look-night .ad-line { font: 900 clamp(2.4rem, 16cqw, 5rem)/.88 "Archivo", sans-serif; font-stretch: 68%; letter-spacing: -.02em; margin: 24px 0; } .look-night .ad-text { margin-bottom: auto; } .look-night .ad-foot { margin-top: 24px; font-weight: 700; }
+
+/* jazz: the Lonely Note after dark */
+.look-jazz > a, .look-jazz > div { background: #160a4a; color: #ffe3f5; } .look-jazz .ad-brand { font: 400 1.35rem/1.1 "Limelight", serif; color: #ff7fd3; } .look-jazz .ad-line { font: 400 clamp(1.7rem, 9.6cqw, 3.4rem)/1.04 "Limelight", serif; margin: 24px 0; } .look-jazz .ad-text { margin-bottom: auto; } .look-jazz .ad-foot { margin-top: 24px; font-weight: 600; color: #ff9fdd; }
+
+/* sushi: salmon on midnight blue */
+.look-sushi > a, .look-sushi > div { background: #11285f; color: #fff3ea; } .look-sushi .ad-brand { font: 800 1.15rem/1.1 "Archivo", sans-serif; font-stretch: 112%; color: #ff9a78; } .look-sushi .ad-line { font: 900 clamp(1.9rem, 12.2cqw, 4rem)/.95 "Archivo", sans-serif; font-stretch: 74%; letter-spacing: -.018em; margin: 24px 0; } .look-sushi .ad-text { margin-bottom: auto; } .look-sushi .ad-foot { margin-top: 24px; font-weight: 600; color: #ffd45e; }
+
+/* deco: the theatre poster */
+.look-deco > a, .look-deco > div { background: repeating-conic-gradient(from 0deg at 50% 118%, #3b1a6e 0 6deg, #ffd9ec 6deg 12deg); color: #3b1a6e; padding: clamp(18px, 6cqw, 34px); } .look-deco .ad-copy { background: #ffd9ec; border: 2px solid #3b1a6e; text-align: center; align-items: center; padding: clamp(20px, 7cqw, 40px); } .look-deco .ad-brand { font: 400 1.3rem/1.1 "Limelight", serif; } .look-deco .ad-line { font: 400 clamp(2.2rem, 14cqw, 4.4rem)/1 "Limelight", serif; margin: auto; padding: 20px 0; } .look-deco .ad-foot { margin-top: 10px; font-weight: 600; }
+
+/* whisper: almost nothing */
+.look-whisper > a, .look-whisper > div { background: #c9e2d4; color: #0e2b1f; } .look-whisper .ad-copy { align-items: center; justify-content: center; text-align: center; gap: 12px; } .look-whisper .ad-line { font: 400 1.55rem/1.2 var(--serif); max-width: 13em; order: -1; } .look-whisper .ad-brand { font-weight: 600; } .look-whisper .ad-foot { font-size: .92rem; }
+
+/* quiet: old money */
+.look-quiet > a, .look-quiet > div { background: #0f2f2b; color: #f1ebdd; }
+#ad-hotsprings > div, .ad:has([href$="ad=hotsprings"]) > a { background: #a9d4e6; color: #0a2a3a; } .ad-band.look-quiet > a, .ad-band.look-quiet > div { grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); } .look-quiet .pic { order: 1; } .look-quiet .ad-line { font: italic 400 clamp(2.6rem, 4.6vw, 5rem)/.96 var(--serif); margin: auto 0 22px; } .look-quiet .ad-brand { font-weight: 600; } .look-quiet .ad-text { max-width: 28ch; } .look-quiet .ad-foot { margin-top: 12px; font-weight: 600; }
+
+/* house: the paper advertising itself */
+.look-house > a, .look-house > div { border: 1px solid currentColor; } .look-house .ad-line { font: 400 clamp(2.2rem, 13cqw, 4rem)/.98 var(--serif); margin: auto 0; padding: 24px 0; } .look-house .ad-brand { font: 400 2rem/1 var(--serif); } .look-house .ad-foot { margin-top: 14px; font-weight: 600; }
+
+.art-ad { padding-top: var(--sec); } .art-ad .ad-block > a { min-height: 300px; } .art-ad .ad-block { max-width: 760px; margin-inline: auto; } .cat-list .ad { margin-block: clamp(40px, 5vw, 80px); }
+
+/* ---------- Classifieds ---------- */
+.class-cols { columns: 4 230px; column-gap: 36px; column-rule: 1px solid var(--rule); } .small-ad { break-inside: avoid; padding: 0 0 18px; margin-bottom: 18px; border-bottom: 1px solid var(--rule); } .small-ad h3 { font: 700 1.08rem/1.25 var(--sans); } .small-ad p { margin: 5px 0; font-size: .97rem; } .small-ad small { color: var(--mid); font-size: .84rem; }
+.class-row { display: grid; grid-template-columns: minmax(190px, 1fr) minmax(0, 4fr); gap: 16px var(--gap); border-top: 1px solid var(--ink); padding-top: 18px; } .class-row + .class-row { margin-top: 34px; } .class-row .class-cols { columns: 3 220px; }
+.ad-wall { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 330px), 1fr)); gap: var(--gap); } #adverts .ad-band { margin-top: clamp(32px, 4vw, 64px); }
+.place-ad { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); gap: 20px clamp(28px, 5vw, 96px); } .place-ad ul { margin-top: 14px; } .place-ad li { padding: 11px 0; border-top: 1px solid var(--rule); }
+
+@media (max-width: 820px) { .ad-band > a, .ad-band > div, .ad-band.look-quiet > a, .ad-band.look-quiet > div { grid-template-columns: minmax(0, 1fr); } .ad-band .pic { order: -1; aspect-ratio: 16/10; width: 100%; height: auto; min-height: 0; } .ad-band .ad-copy { gap: 0; min-height: 250px; } .class-row, .place-ad { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .class-cols, .class-row .class-cols { columns: 1; } }
