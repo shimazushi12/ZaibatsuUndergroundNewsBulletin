@@ -17,9 +17,9 @@ ZUNB.site = {
   /* The folder the pictures are in, inside ZUNB Website. */
   photoFolder: "photos/ZUNB Photos",
   /* The story at the top of the front page. Use any article id. */
-  lead: "judge-replaced",
+  lead: "oda-not-guilty",
   /* The case shown in the black band on the front page. */
-  featuredCase: "lonely-note",
+  featuredCase: "oda",
   /* Stories in the ivory band on the front page, in order. */
   longReads: ["comedy-club", "red-car", "midori-no-hi", "one-name-on-the-deeds", "lonely-note-questions", "yum-yum-night"],
   /* What the search box suggests before anybody types. */
@@ -30,8 +30,8 @@ ZUNB.site = {
 
 /* Breaking news ticker. "to" is an article id, or leave it out for plain text. */
 ZUNB.ticker = [
-  { text: "Judge replaced ahead of Kaiji Oda murder trial", to: "judge-replaced" },
-  { text: "Oda verdict expected on 23 December", to: "judge-replaced" },
+  { text: "Kaiji Oda found not guilty", to: "oda-not-guilty" },
+  { text: "What people in court saw as the Oda verdict was read", to: "oda-verdict-gallery" },
   { text: "Higashi Dori closed overnight from 29 December", to: "higashi-dori-nights" },
   { text: "Kanon Park visible from the Waterfront again", to: "kanon-park-view" },
   { text: "Last train moves to 00:40 from 4 January", to: "last-train" },
@@ -91,13 +91,13 @@ ZUNB.authors = {
 ZUNB.cases = {
   oda: {
     title: "The trial of Kaiji Oda",
-    status: "Verdict expected on 23 December",
-    statusNote: "A new judge has been appointed from Tokyo",
-    line: "Special Investigator Kaiji Oda is facing charges over the death of Akihiko Kanzaki.",
+    status: "Not guilty",
+    statusNote: "The verdict was read on 23 December 2036",
+    line: "Special Investigator Kaiji Oda has been found not guilty of murder over the killing at the Lonely Note.",
     photo: { src: "case-oda.jpg", focus: "50% 6%" },
     summary: [
       "Akihiko Kanzaki was killed on 24 August 2036 at the Lonely Note, a jazz club on Sabishi Lane. Witnesses say Oda confronted him over an alleged bribe, and that gunshots followed a fight.",
-      "The case has attracted significant attention because of Oda’s position as a Special Investigator and the circumstances surrounding the incident. The presiding judge was replaced one day before the expected verdict. The reason has not been disclosed."
+      "The trial attracted significant attention because of Oda’s position as a Special Investigator. The presiding judge was replaced one day before the verdict, and the new judge from Tokyo found Oda not guilty on 23 December 2036."
     ],
     related: { id: "lonely-note", label: "How it began" },
     people: [],
@@ -106,20 +106,21 @@ ZUNB.cases = {
       { date: "2036-09-07", type: "city", title: "Two witnesses speak", text: "Customers who were inside the club tell ZUNB what they saw and heard.", article: "lonely-note-questions" },
       { date: "2036-09-16", type: "court", title: "Oda is to stand trial", text: "Police Headquarters takes over the investigation and the case goes to court.", article: "lonely-note-headquarters" },
       { date: "2036-12-22", type: "court", title: "The judge is replaced", text: "The court administration confirms that a new judge from Tokyo will oversee the remaining proceedings.", article: "judge-replaced" },
-      { date: "2036-12-23", type: "court", title: "Final verdict expected", text: "Court officials say the trial will proceed as scheduled." }
+      { date: "2036-12-23", type: "court", title: "Oda is found not guilty", text: "The judge reads the verdict in front of the public seats and clears Oda of murder.", article: "oda-not-guilty" },
+      { date: "2036-12-24", type: "city", title: "People describe the verdict", text: "Three people who were in court tell ZUNB what they saw.", article: "oda-verdict-gallery" }
     ],
     documents: []
   },
 
   "lonely-note": {
     title: "The Lonely Note incident",
-    status: "Now before the court",
-    statusNote: "Kaiji Oda is on trial over the death of Akihiko Kanzaki",
-    line: "Akihiko Kanzaki was killed at a jazz club on Sabishi Lane. Special Investigator Kaiji Oda is on trial over his death.",
+    status: "Trial finished",
+    statusNote: "Kaiji Oda was found not guilty on 23 December 2036",
+    line: "Akihiko Kanzaki was killed at a jazz club on Sabishi Lane. Special Investigator Kaiji Oda was tried over his death and found not guilty.",
     photo: { src: "case-lonely-note.jpg" },
     summary: [
       "On the night of 24 August 2036, Special Investigator Kaiji Oda confronted Akihiko Kanzaki of the Kanzaki Consortium at the Lonely Note. Witnesses say it was about an attempt to bribe an active officer. Kanzaki was killed after the argument turned into a fight and shots were fired.",
-      "Investigators closed the club that night. In September Oda was sent to trial."
+      "Investigators closed the club that night. In September Oda was sent to trial, and in December he was found not guilty."
     ],
     related: { id: "oda", label: "What happened next" },
     people: [],
@@ -128,7 +129,8 @@ ZUNB.cases = {
       { date: "2036-08-25", type: "city", title: "Residents gather outside the club", text: "Police keep the entrance closed and ask the crowd to leave at around noon.", article: "sabishi-lane-morning" },
       { date: "2036-09-07", type: "city", title: "Two witnesses speak", text: "Two customers tell ZUNB what they saw and heard during the fight.", article: "lonely-note-questions" },
       { date: "2036-09-16", type: "police", title: "Oda is to stand trial", text: "Police Headquarters takes over the investigation and the case goes to court.", article: "lonely-note-headquarters" },
-      { date: "2036-12-22", type: "court", title: "The judge is replaced", text: "One day before the expected verdict, a new judge is appointed from Tokyo.", article: "judge-replaced" }
+      { date: "2036-12-22", type: "court", title: "The judge is replaced", text: "One day before the expected verdict, a new judge is appointed from Tokyo.", article: "judge-replaced" },
+      { date: "2036-12-23", type: "court", title: "Oda is found not guilty", text: "The trial ends and Oda is cleared of murder.", article: "oda-not-guilty" }
     ],
     documents: [
       { title: "Appeal for witnesses", date: "2036-08-24", type: "Police statement", text: ["Officers are investigating a death at a premises on Sabishi Lane.", "Anyone who was at the Lonely Note on Sunday evening is asked to contact the Old Town police station."] }

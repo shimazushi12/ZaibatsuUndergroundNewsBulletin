@@ -39,12 +39,51 @@ window.ZUNB = window.ZUNB || {};
 ZUNB.articles = [
 
   {
+    id: "oda-verdict-gallery",
+    title: "What people in court saw as the Oda verdict was read",
+    sub: "Three people who sat in the public seats on Tuesday told ZUNB about the moment Kaiji Oda was found not guilty.",
+    cat: "crime", kind: "news", pub: "bulletin", author: "morino",
+    date: "2036-12-24T10:30", place: "Zaibatsu City",
+    layout: "split", case: "oda", focus: "50% 70%",
+    tags: ["Kaiji Oda", "court", "verdict", "not guilty", "judge", "witnesses"],
+    body: [
+      "Three people who watched the end of the Kaiji Oda trial from the public seats have described to ZUNB what happened when the verdict was read. Two of them had expected Oda to be found guilty.",
+      "All three said the judge began by telling the court that he had reviewed the evidence and the findings. He then started to read the verdict and stopped before giving the result.",
+      { quote: "He stopped in the middle of the sentence. I thought he had lost his place on the page.", by: "A retired teacher from Old Town" },
+      "When the judge said that Oda was not guilty, people in the public seats gasped and began talking to each other. One of the three said it was too loud to hear anything else from the front of the courtroom.",
+      { quote: "I turned to ask my husband if I had heard it correctly, and he was asking me the same question.", by: "A shop worker who attended with her husband" },
+      "They all remembered Oda in the same way. He kept his head down while the judge was speaking and only looked up after the verdict had been given. None of them heard him say anything.",
+      "We asked whether they agreed with the decision. Two said yes. The third said he would wait to read the court’s written reasons before making up his mind."
+    ]
+  },
+
+  {
+    id: "oda-not-guilty",
+    title: "Kaiji Oda Found Not Guilty",
+    sub: "The court has cleared the Special Investigator of murder over the killing at the Lonely Note in August.",
+    cat: "crime", kind: "news", pub: "court", author: "courtdesk",
+    date: "2036-12-23T16:00", place: "Zaibatsu City",
+    layout: "wide", case: "oda", status: "breaking", focus: "49% 45%",
+    tall: "oda-not-guilty-tall.jpg",
+    tags: ["Kaiji Oda", "court", "verdict", "not guilty", "judge", "Lonely Note"],
+    body: [
+      "Special Investigator Kaiji Oda has been found not guilty of murder. The verdict was read in court on Tuesday and brings one of the city’s most closely followed trials to an end.",
+      "The judge, who was appointed from Tokyo one day earlier, told the court that he had reviewed the evidence and the findings presented during the trial before reaching his decision.",
+      { quote: "The defendant, Kaiji Oda, is hereby found not guilty.", by: "The judge, reading the verdict" },
+      "The judge paused for several seconds before giving the result. People in the public seats gasped when they heard it, and the courtroom remained noisy after the verdict had been read.",
+      "Oda kept his head down while the judge was speaking and looked up once the decision had been announced. He did not make a statement in court.",
+      "The court has not yet published its written reasons for the verdict. Police have not said whether Oda will return to work as a Special Investigator.",
+      "Further updates will follow."
+    ]
+  },
+
+  {
     id: "judge-replaced",
     title: "Judge Replaced Ahead of Kaiji Oda Murder Trial",
     sub: "A new judge has been appointed from Tokyo to oversee the remaining proceedings.",
     cat: "crime", kind: "news", pub: "court", author: "courtdesk",
     date: "2036-12-22T18:00", place: "Zaibatsu City",
-    layout: "wide", case: "oda", status: "breaking", focus: "18% 50%",
+    layout: "wide", case: "oda", focus: "18% 50%",
     tall: "judge-replaced-tall.jpg",
     tags: ["Kaiji Oda", "Akihiko Kanzaki", "court", "judge", "Tokyo"],
     body: [
