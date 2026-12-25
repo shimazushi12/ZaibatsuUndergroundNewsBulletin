@@ -214,7 +214,7 @@
       } else {
         const r = Z.find(q), s = Z.suggest(q), rest = r.others.filter((x) => !x.writer && !s.some((p) => p.href === x.href)).slice(0, 3), total = r.stories.length + r.others.length;
         const left = s.length ? `<h2>${r.fixed ? "Did you mean" : "Suggestions"}</h2><ul class="terms">${s.map((p) => term(p.label, p.href, p.note, r.fixed || q)).join("")}</ul>` : `<h2>Try searching for</h2><ul class="terms">${(Z.site.searchIdeas || []).slice(0, 6).map(byName).join("")}</ul>`;
-        const right = total ? `<h2>${r.close ? "Closest matches" : "Results"}</h2><ul>${r.stories.slice(0, 4).map((x) => storyRow(x, q)).join("")}${rest.map((x) => `<li><a data-opt href="${x.href}"><span class="t-s">${Z.mark(x.title, q)}</span><small>${esc(x.type)}</small></a></li>`).join("")}</ul><a class="more" data-opt href="${link("search", { q })}">See all ${Z.plural(total, "result")}</a>` : `<h2>Nothing matches “${esc(q)}”</h2><p>These are the newest stories instead.</p><ul>${Z.latest(3).map((x) => storyRow(x)).join("")}</ul>`;
+        const right = total ? `<h2>${r.close ? "Closest matches" : "Results"}</h2><ul>${r.stories.slice(0, 4).map((x) => storyRow(x, q)).join("")}${rest.map((x) => `<li><a data-opt href="${x.href}"><span class="t-s">${Z.mark(x.title, q)}</span><small>${esc(x.type)}</small></a></li>`).join("")}</ul><a class="more" data-opt href="${link("search", { q })}">See all ${Z.plural(total, "result")}</a>` : `<h2>Nothing matches \"${esc(q)}\"</h2><p>These are the newest stories instead.</p><ul>${Z.latest(3).map((x) => storyRow(x)).join("")}</ul>`;
         quick.innerHTML = `<div>${left}</div><div>${right}</div>`;
         say.textContent = total ? Z.plural(total, "result") : "No results";
       }

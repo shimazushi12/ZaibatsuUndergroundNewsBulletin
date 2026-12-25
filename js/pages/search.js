@@ -12,8 +12,8 @@
       if (!st.q) return `${tryList("You searched for", Z.store.get("searches", []))}${ideas()}<section class="tries"><h2 class="t-m">Newest stories</h2></section>${Z.latest(4).map((a) => story(a, 1)).join("")}`;
       const r = Z.find(st.q), l = Z.search(st.q, st), more = st.cat ? [] : r.others;
       if (!l.length && !more.length) return st.cat
-        ? `<div class="empty"><p>Nothing in ${Z.categories[st.cat].name.toLowerCase()} matches “${esc(st.q)}”.</p><button type="button" class="button" data-cat="">Search everything</button></div>`
-        : `<div class="empty"><p>Nothing in ZUNB matches “${esc(st.q)}” yet.</p></div>${ideas()}<section class="tries"><h2 class="t-m">Newest stories</h2></section>${Z.latest(3).map((a) => story(a, 1)).join("")}`;
+        ? `<div class="empty"><p>Nothing in ${Z.categories[st.cat].name.toLowerCase()} matches \"${esc(st.q)}\".</p><button type="button" class="button" data-cat="">Search everything</button></div>`
+        : `<div class="empty"><p>Nothing in ZUNB matches \"${esc(st.q)}\" yet.</p></div>${ideas()}<section class="tries"><h2 class="t-m">Newest stories</h2></section>${Z.latest(3).map((a) => story(a, 1)).join("")}`;
       const note = r.fixed ? `Showing results for <b>${esc(r.fixed)}</b>.` : r.close ? "Nothing has all of those words. These are the closest matches." : "";
       return `${note ? `<p class="note">${note}</p>` : ""}${l.map((a, i) => story(a, i, st.q)).join("")}${more.length ? `<section class="also"><h2 class="t-l">${l.length ? "Also in ZUNB" : "In ZUNB"}</h2><ul>${more.map((x) => `<li><a href="${x.href}"><small>${esc(x.type)}</small><div><h3 class="t-s">${Z.mark(x.title, st.q)}</h3><p class="sub">${Z.mark(x.text, st.q)}</p></div></a></li>`).join("")}</ul></section>` : ""}`;
     };
@@ -26,13 +26,13 @@
     };
 
     return {
-      title: `${st.q ? `“${st.q}”` : "Search"} | ZUNB`, active: "search",
+      title: `${st.q ? `\"${st.q}\"` : "Search"} | ZUNB`, active: "search",
       html: `<section class="page-top wrap search-top"><h1 class="vh">Search</h1><form role="search" data-page-search><label class="vh" for="q">Search titles and stories</label><input id="q" type="search" value="${esc(st.q)}" placeholder="Search" autocomplete="off" spellcheck="false"><button type="button" class="x" data-clear aria-label="Clear search" ${st.q ? "" : "hidden"}>${U.icon("close")}</button></form><div class="sugg" data-sugg>${suggestions()}</div></section><div class="filters wrap" data-bar>${bar()}</div><div class="hits wrap swap-area" data-hits>${results()}</div>`,
       init(main) {
         const input = $("#q", main); let timer;
         const draw = (soft) => {
           const change = () => { $("[data-sugg]", main).innerHTML = suggestions(); $("[data-bar]", main).innerHTML = bar(); $("[data-hits]", main).innerHTML = results(); $("[data-clear]", main).hidden = !input.value; };
-          Z.setUrl("search", { q: st.q, cat: st.cat }, `${st.q ? `“${st.q}”` : "Search"} | ZUNB`);
+          Z.setUrl("search", { q: st.q, cat: st.cat }, `${st.q ? `\"${st.q}\"` : "Search"} | ZUNB`);
           soft ? change() : Z.motion.swap(change);
         };
         const remember = () => { if (st.q.length > 2 && !Z.find(st.q).close && Z.find(st.q).stories.length + Z.find(st.q).others.length) Z.store.set("searches", [st.q, ...Z.store.get("searches", []).filter((s) => Z.fold(s) !== Z.fold(st.q))].slice(0, 6)); };

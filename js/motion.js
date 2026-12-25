@@ -26,11 +26,12 @@
   };
 
   /* ---------- Headlines that fill their column ----------
-     data-fit="2" means: as large as possible on at most two lines. */
+     data-fit="2" means: on at most two lines. data-max is the largest size
+     in pixels. Phones never go above 14% of the width of the screen. */
   const fitOne = (h) => {
     const lines = Number(h.dataset.fit), box = h.clientWidth;
     if (!box) return;
-    let lo = 34, hi = Math.min(Number(h.dataset.max || 420), innerHeight * Number(h.dataset.vh || 0.62));
+    let lo = 30, hi = Math.min(Number(h.dataset.max || 92), innerWidth * 0.14);
     const ws = $$(".w", h);
     const fits = (s) => {
       h.style.fontSize = s + "px";

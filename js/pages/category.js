@@ -8,7 +8,7 @@
 
     const lead = (list) => {
       const [a, b, c, ...rest] = list;
-      if (!a) return `<p class="empty">No stories of this kind in the section yet. Choose “All” to see the rest.</p>`;
+      if (!a) return `<p class="empty">No stories of this kind in the section yet. Choose \"All\" to see the rest.</p>`;
       return `<div class="cat-lead">${U.story.side(a, { size: "t-xl", cat: false, by: true, ratio: "5/4" })}</div>
         ${b ? `<div class="cat-two">${U.story.stack(b, { size: "t-l", cat: false, ratio: "16/9" })}${c ? U.story.stack(c, { size: "t-m", cat: false, ratio: "4/3" }) : ""}</div>` : ""}
         ${U.ad(Z.adFor(state.id, "band"))}${rest.length ? `<div class="ledger">${rest.map(U.story.row).join("")}</div>` : ""}`;

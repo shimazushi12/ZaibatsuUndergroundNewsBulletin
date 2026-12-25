@@ -34,7 +34,7 @@
     const html = `
     <section class="lead wrap" aria-label="Top story">
       <div class="lead-words">
-        ${U.headline(lead.title, "h1", "lead-head", `data-fit="${lines}" data-vh="${(0.54 / lines).toFixed(3)}"`).replace(/(<h1[^>]*>)([\s\S]*)(<\/h1>)/, `$1<a href="${U.to(lead)}">$2</a>$3`)}
+        ${U.headline(lead.title, "h1", "lead-head", `data-fit="${lines}" data-max="100"`).replace(/(<h1[^>]*>)([\s\S]*)(<\/h1>)/, `$1<a href="${U.to(lead)}">$2</a>$3`)}
         <div class="lead-text">
           <div>${U.meta(lead, { time: true })}<p class="lead-sub">${esc(lead.sub)}</p></div>
           <div class="lead-body">${paras.map((p) => `<p>${esc(p)}</p>`).join("")}<p><a class="more" href="${U.to(lead)}">Read the full report</a></p></div>

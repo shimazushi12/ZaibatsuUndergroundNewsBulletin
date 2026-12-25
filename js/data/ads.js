@@ -21,7 +21,7 @@ window.ZUNB = window.ZUNB || {};
 
 ZUNB.ads = [
   { id: "yumyum", brand: "Yum Yum", line: "Open all night.", text: "Rice balls, hot coffee and cold noodles at any hour.", foot: "Old Town Street, by the gate", look: "slab", shape: "band", photo: { src: "ad-yumyum.jpg" } },
-  { id: "midori", brand: "Midori no Hi", line: "Order for four. Come alone.", text: "Gyoza, katsu curry and ramen, in portions big enough to share. You don’t have to share.", foot: "Japanese restaurant, by Sabishi Lane. Open 11:00 to 23:00.", look: "kitchen", shape: "block", photo: { src: "ad-midori.jpg" } },
+  { id: "midori", brand: "Midori no Hi", line: "Order for four. Come alone.", text: "Gyoza, katsu curry and ramen, in portions big enough to share. You don't have to share.", foot: "Japanese restaurant, by Sabishi Lane. Open 11:00 to 23:00.", look: "kitchen", shape: "block", photo: { src: "ad-midori.jpg" } },
   { id: "beanbrew", brand: "Bean Brew", line: "Stronger than your alarm.", text: "Fresh coffee from 5:30, before the first train.", foot: "Business District", look: "wide", shape: "block", photo: { src: "ad-beanbrew.jpg" } },
   { id: "befashion", brand: "BE Fashion", line: "Be late. Be worth it.", text: "The winter collection, for everyone who says ten minutes and takes an hour.", foot: "On the way from the Crossing to Old Town", look: "fashion", shape: "band", photo: { src: "ad-befashion.jpg", focus: "50% 45%" } },
   { id: "befashion-instore", brand: "BE Fashion", line: "Dress like you have somewhere to be.", text: "The red coat, the evening dress, the printed jeans and the trench, all in store this week.", foot: "Open until 22:00", look: "instore", shape: "band", photo: { src: "ad-befashion-instore.jpg", focus: "50% 40%" } },

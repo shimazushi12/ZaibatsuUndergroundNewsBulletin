@@ -5,7 +5,7 @@
 
   Z.pages["case-files"] = () => ({
     title: "Case files | ZUNB", active: "cases",
-    html: `<header class="page-top wrap">${U.headline("Case files", "h1", "t-xxl")}<p class="page-line">Everything we have published on the city’s major cases, in one place and in order.</p></header>
+    html: `<header class="page-top wrap">${U.headline("Case files", "h1", "t-xxl")}<p class="page-line">Everything we have published on the city's major cases, in one place and in order.</p></header>
     <div class="files wrap">${Object.entries(Z.cases).map(([id, c]) => `<article class="file"><a class="cover" href="${link("case", { id })}" tabindex="-1" aria-hidden="true">${U.pic(c.photo, { ratio: "16/9" })}</a><div><h2 class="t-xl"><a href="${link("case", { id })}">${esc(c.title)}</a></h2><p class="page-line">${esc(c.line)}</p><dl><div><dt>Status</dt><dd>${esc(c.status)}</dd></div><div><dt>First report</dt><dd>${Z.date.mid(c.timeline[0].date)}</dd></div><div><dt>In the file</dt><dd>${Z.plural(Z.inCase(id).length, "story", "stories")}${c.documents.length ? `, ${Z.plural(c.documents.length, "document")}` : ""}</dd></div></dl></div></article>`).join("")}</div>`
   });
 
@@ -20,7 +20,7 @@
     return {
       title: `${c.title} | ZUNB case files`, active: "cases", description: c.line,
       html: `
-      <header class="case-head"><div class="wrap"><div>${U.headline(c.title, "h1", "case-title", 'data-fit="2" data-max="210"')}<p class="case-line">${esc(c.line)}</p><p class="case-state"><b>${esc(c.status)}</b>${esc(c.statusNote)}</p></div><div class="case-photo" data-drift>${U.pic(c.photo, { ratio: "4/5", eager: true })}</div></div></header>
+      <header class="case-head"><div class="wrap"><div>${U.headline(c.title, "h1", "case-title", 'data-fit="2" data-max="92"')}<p class="case-line">${esc(c.line)}</p><p class="case-state"><b>${esc(c.status)}</b>${esc(c.statusNote)}</p></div><div class="case-photo" data-drift>${U.pic(c.photo, { ratio: "4/5", eager: true })}</div></div></header>
       <nav class="case-nav" aria-label="In this file"><div class="wrap">${parts.map(([k, n]) => `<a href="#${k}" data-jump="${k}">${n}</a>`).join("")}</div></nav>
       <section class="case-sum wrap">${c.summary.map((s) => `<p>${esc(s)}</p>`).join("")}${c.related ? `<p class="case-next">${esc(c.related.label)}: <a class="more" href="${link("case", { id: c.related.id })}">${esc(Z.cases[c.related.id].title)}</a></p>` : ""}</section>
       <section class="wrap case-part" id="timeline"><header class="sec-head">${U.headline("Timeline", "h2", "t-l")}<div class="tl-tools">${types.length > 1 ? `<div class="chips" role="group" aria-label="Show"><button type="button" data-type="" aria-pressed="true">Everything</button>${types.map((t) => `<button type="button" data-type="${t}" aria-pressed="false">${TYPES[t]}</button>`).join("")}</div>` : ""}<button type="button" class="more" data-order>Newest first</button></div></header><ol class="tl swap-area" data-tl>${line()}</ol></section>

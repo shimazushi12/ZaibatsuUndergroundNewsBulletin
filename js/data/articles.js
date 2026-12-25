@@ -53,7 +53,7 @@ ZUNB.articles = [
       "When the judge said that Oda was not guilty, people in the public seats gasped and began talking to each other. One of the three said it was too loud to hear anything else from the front of the courtroom.",
       { quote: "I turned to ask my husband if I had heard it correctly, and he was asking me the same question.", by: "A shop worker who attended with her husband" },
       "They all remembered Oda in the same way. He kept his head down while the judge was speaking and only looked up after the verdict had been given. None of them heard him say anything.",
-      "We asked whether they agreed with the decision. Two said yes. The third said he would wait to read the court’s written reasons before making up his mind."
+      "We asked whether they agreed with the decision. Two said yes. The third said he would wait to read the court's written reasons before making up his mind."
     ]
   },
 
@@ -67,7 +67,7 @@ ZUNB.articles = [
     tall: "oda-not-guilty-tall.jpg",
     tags: ["Kaiji Oda", "court", "verdict", "not guilty", "judge", "Lonely Note"],
     body: [
-      "Special Investigator Kaiji Oda has been found not guilty of murder. The verdict was read in court on Tuesday and brings one of the city’s most closely followed trials to an end.",
+      "Special Investigator Kaiji Oda has been found not guilty of murder. The verdict was read in court on Tuesday and brings one of the city's most closely followed trials to an end.",
       "The judge, who was appointed from Tokyo one day earlier, told the court that he had reviewed the evidence and the findings presented during the trial before reaching his decision.",
       { quote: "The defendant, Kaiji Oda, is hereby found not guilty.", by: "The judge, reading the verdict" },
       "The judge paused for several seconds before giving the result. People in the public seats gasped when they heard it, and the courtroom remained noisy after the verdict had been read.",
@@ -125,7 +125,7 @@ ZUNB.articles = [
       "The club is in a basement below a block of flats, and it will lose its lease if the residents complain about noise. Comedians perform in a low voice, and the audience raises their hands instead of clapping.",
       { quote: "On our worst night a man in the second row had to go outside because he could not stop.", by: "The manager of the Quiet Room" },
       { h: "Why it works" },
-      "Regulars say that trying to hold in a laugh makes everything funnier. By the second half of Saturday’s show, most of the audience had scarves over their mouths.",
+      "Regulars say that trying to hold in a laugh makes everything funnier. By the second half of Saturday's show, most of the audience had scarves over their mouths.",
       "One of the residents upstairs has since found out about the club. The manager says he did not complain and has bought a season ticket."
     ]
   },
@@ -204,14 +204,14 @@ ZUNB.articles = [
 
   {
     id: "council-budget",
-    title: "Mayor closed the city’s busiest road and traffic got faster",
+    title: "Mayor closed the city's busiest road and traffic got faster",
     sub: "People called the two-week test the worst idea of the year. Then the average drive across the city centre became eight minutes shorter.",
     cat: "politics", kind: "news", pub: "bulletin", author: "sena",
     date: "2036-12-18T19:30", place: "City Hall",
     layout: "split",
     tags: ["Seiji Kuronaga", "traffic", "Zaibatsu Odori Boulevard", "Zaibatsu Crossing", "City Hall", "council"],
     body: [
-      "Mayor Seiji Kuronaga closed Zaibatsu Odori Boulevard to cars for two weeks this month, saying it would fix the city’s traffic. Most people thought he had lost his mind. The boulevard is the busiest road in Zaibatsu.",
+      "Mayor Seiji Kuronaga closed Zaibatsu Odori Boulevard to cars for two weeks this month, saying it would fix the city's traffic. Most people thought he had lost his mind. The boulevard is the busiest road in Zaibatsu.",
       "The results were published on Thursday. While the road was closed, the average drive across the city centre fell from 34 minutes to 26. Buses ran on time and ambulances reached the hospital three minutes sooner.",
       { h: "Why it worked" },
       "The boulevard is the shortest way across the city, so almost every driver used it. They all met at Zaibatsu Crossing, and the queue there blocked the streets around it as well. One shortcut was slowing down the whole city.",
@@ -269,8 +269,8 @@ ZUNB.articles = [
       "Old Town won the rooftop cup on Sunday with a 4–3 win over Waterfront. The five-a-side final was played on top of a car park in the Business District.",
       "The match was stopped nine times because the ball had gone over the fence. Under the rules, the player who kicks it off the roof has to go down eleven floors to fetch it. The final took almost two hours.",
       { h: "Late winner" },
-      "Waterfront led twice. Old Town made it 3–3 while two Waterfront players were still downstairs looking for a ball. The winning goal came in the last minute, when Old Town’s goalkeeper scored from her own half.",
-      { quote: "I was trying to waste time. I did not mean to score.", by: "Old Town’s goalkeeper" },
+      "Waterfront led twice. Old Town made it 3–3 while two Waterfront players were still downstairs looking for a ball. The winning goal came in the last minute, when Old Town's goalkeeper scored from her own half.",
+      { quote: "I was trying to waste time. I did not mean to score.", by: "Old Town's goalkeeper" },
       "The trophy is a rice cooker. Old Town will keep it until the next tournament in June."
     ]
   },
@@ -284,9 +284,9 @@ ZUNB.articles = [
     layout: "split",
     tags: ["rice balls", "Yum Yum", "food test", "shops"],
     body: [
-      "Yum Yum’s salted salmon rice ball is the best in the city, according to a ZUNB taste test of fourteen brands.",
+      "Yum Yum's salted salmon rice ball is the best in the city, according to a ZUNB taste test of fourteen brands.",
       "The panel was made up of two taxi drivers, a nurse, a student, a retired sushi chef and our business editor. The labels were removed before the test. Each rice ball was marked for rice, filling, seaweed and how easy it was to open.",
-      { facts: "The top three", items: ["1. Yum Yum, salted salmon: “Fresh, and plenty of filling.”", "2. Station kiosk, pickled plum: “Very sour, but good.”", "3. Yum Yum, tuna: “I eat this every day anyway.”"] },
+      { facts: "The top three", items: ["1. Yum Yum, salted salmon: \"Fresh, and plenty of filling.\"", "2. Station kiosk, pickled plum: \"Very sour, but good.\"", "3. Yum Yum, tuna: \"I eat this every day anyway.\""] },
       "The lowest score went to a rice ball with a wrapper that none of the panel could open. The retired sushi chef did not give any marks, but he asked if he could take the leftover salmon ones home."
     ]
   },
@@ -316,11 +316,11 @@ ZUNB.articles = [
     layout: "split",
     tags: ["arcade", "games", "Old Town", "history"],
     body: [
-      "The owner of Old Town’s last arcade opens every morning in the same way. He takes a coin out of his shirt pocket, puts it in the oldest machine and plays one game.",
+      "The owner of Old Town's last arcade opens every morning in the same way. He takes a coin out of his shirt pocket, puts it in the oldest machine and plays one game.",
       "It is the first coin a customer ever paid him, 31 years ago. He takes it back out of the machine every night when he closes.",
       "The arcade has twenty-two machines, and nineteen of them work. The owner repairs them himself with parts from the other three.",
       { quote: "Children try to touch the screen and swipe it. I have to show them what a joystick is.", by: "The owner" },
-      "The highest score on the machine by the door was set in the arcade’s second week. The owner says it is his, but the name on the screen is AAA, so he cannot prove it."
+      "The highest score on the machine by the door was set in the arcade's second week. The owner says it is his, but the name on the screen is AAA, so he cannot prove it."
     ]
   },
 
@@ -376,7 +376,7 @@ ZUNB.articles = [
       "The last train from Zaibatsu Station will leave at 00:40 from 4 January, twenty minutes later than it does now.",
       "The change follows a petition signed by four thousand people who work late in the Business District. Many restaurants and offices close at midnight, which leaves staff only a few minutes to reach the platform.",
       { quote: "I miss the last train about once a week and have to pay for a taxi. This will save me a lot of money.", by: "A cleaner in the Business District" },
-      "The first train of the day will still leave at 5:40. The station’s cleaning crew will start twenty minutes later."
+      "The first train of the day will still leave at 5:40. The station's cleaning crew will start twenty minutes later."
     ]
   },
 
@@ -463,7 +463,7 @@ ZUNB.articles = [
         { src: "yum-yum-night-3.jpg", caption: "" },
         { src: "yum-yum-night-4.jpg", caption: "" }
       ] },
-      "During last year’s flood the staff moved the food to the top shelves and kept serving. The shop’s best-selling product is the salted salmon rice ball, which costs J₵ 1.90."
+      "During last year's flood the staff moved the food to the top shelves and kept serving. The shop's best-selling product is the salted salmon rice ball, which costs J₵ 1.90."
     ]
   },
 
@@ -483,7 +483,7 @@ ZUNB.articles = [
       "That was the reason he did it. When the contracts came up for renewal, each company knew the price it had to beat, and the offers came in lower than before. The city now pays about a fifth less for the same work.",
       { quote: "We spent a week telling him why it would never work. He listened to all of it, thanked us and did it anyway.", by: "A member of the council" },
       "Some of the older companies in Zaibatsu are unhappy with him, as they had been charging the city more than anyone else. His critics say he does not explain his plans until they are already under way.",
-      "Kuronaga told ZUNB that he would rather be asked about it afterwards. “If I explain it first, people argue with the idea,” he said. “If I do it first, they can argue with the result.”"
+      "Kuronaga told ZUNB that he would rather be asked about it afterwards. \"If I explain it first, people argue with the idea,\" he said. \"If I do it first, they can argue with the result.\""
     ]
   },
 

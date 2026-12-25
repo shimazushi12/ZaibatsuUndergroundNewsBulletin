@@ -59,7 +59,7 @@ ZUNB.categories = {
   business:       { name: "Business",       line: "Shops, property and money." },
   politics:       { name: "Politics",       line: "News from City Hall and the council." },
   crime:          { name: "Crime",          line: "Police, courts and cases across the city." },
-  opinion:        { name: "Opinion",        line: "Columns and readers’ letters." },
+  opinion:        { name: "Opinion",        line: "Columns and readers' letters." },
   investigations: { name: "Investigations", line: "Longer reports and exclusives.", quiet: true }
 };
 
@@ -97,7 +97,7 @@ ZUNB.cases = {
     photo: { src: "case-oda.jpg", focus: "50% 6%" },
     summary: [
       "Akihiko Kanzaki was killed on 24 August 2036 at the Lonely Note, a jazz club on Sabishi Lane. Witnesses say Oda confronted him over an alleged bribe, and that gunshots followed a fight.",
-      "The trial attracted significant attention because of Oda’s position as a Special Investigator. The presiding judge was replaced one day before the verdict, and the new judge from Tokyo found Oda not guilty on 23 December 2036."
+      "The trial attracted significant attention because of Oda's position as a Special Investigator. The presiding judge was replaced one day before the verdict, and the new judge from Tokyo found Oda not guilty on 23 December 2036."
     ],
     related: { id: "lonely-note", label: "How it began" },
     people: [],

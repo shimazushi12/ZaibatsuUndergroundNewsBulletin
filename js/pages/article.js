@@ -29,7 +29,7 @@
     /* a photo with an upright version shows that on phones, and all of itself on wide screens */
     const hero = !a.tall ? a.photo : matchMedia("(max-width: 780px)").matches ? { ...a.photo, src: a.tall, focus: "50% 8%" } : { ...a.photo, focus: "50% 50%" };
     const photo = (ratio) => `<figure class="art-photo"><button type="button" class="zoom" data-zoom="0" aria-label="View photograph larger" data-drift>${U.pic(hero, { ratio, eager: true })}</button><figcaption>${esc(a.photo.caption || "")}</figcaption></figure>`;
-    const title = U.headline(a.title, "h1", "art-head", `data-fit="${a.layout === "type" ? 2 : a.title.length < 14 ? 2 : a.title.length < 34 ? 3 : a.layout === "wide" ? 3 : 4}" data-max="${a.layout === "split" ? 300 : 230}"`);
+    const title = U.headline(a.title, "h1", "art-head", `data-fit="${a.layout === "type" ? 2 : a.title.length < 14 ? 2 : a.title.length < 34 ? 3 : a.layout === "wide" ? 3 : 4}" data-max="${a.layout === "split" ? 72 : 84}"`);
     const words = `<p class="meta">${head}</p>${title}<p class="art-sub">${esc(a.sub)}</p>`;
 
     const top = {

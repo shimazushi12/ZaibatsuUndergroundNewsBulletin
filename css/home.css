@@ -1,7 +1,7 @@
 /* ---------- Top story ---------- */
 .lead { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: var(--gap); padding-top: clamp(20px, 2.4vw, 36px); align-items: stretch; }
-.lead-words { display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
-.lead-head { font: 400 8rem/.8 var(--serif); letter-spacing: -.045em; margin-left: -.03em; padding-bottom: .2em; }
+.lead-words { display: flex; flex-direction: column; gap: 14px; }
+.lead-head { font: 400 8rem/.8 var(--serif); letter-spacing: -.035em; margin-left: -.03em; padding-bottom: .2em; text-wrap: balance; }
 .lead-head a { display: block; }
 .lead-text { display: grid; grid-template-columns: 1fr 1.25fr; gap: var(--gap); border-top: 1px solid var(--ink); padding-top: 18px; }
 .lead-sub { font: 400 clamp(1.5rem, 1.75vw, 1.8rem)/1.16 var(--serif); margin-top: 10px; text-wrap: pretty; }
